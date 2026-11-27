@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Café Bom: café artesanal, ambiente acolhedor e sabores especiais na cidade."
+    />
+    <meta property="og:title" content="Café Bom | Café e aconchego" />
+    <meta
+      property="og:description"
+      content="Cafés especiais, refeições e sobremesas em um ambiente acolhedor."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="cart.js" defer></script>
+    <script src="admin.js" defer></script>
+    <title>Café Bom</title>
+  </head>
+  <body>
+    <header class="header">
+      <a class="logo" href="index.html" aria-label="Ir para o início">
+        <span>Café</span> Bom
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button
+        class="cart-toggle"
+        id="cart-toggle"
+        type="button"
+        aria-controls="cart-panel"
+        aria-expanded="false"
+      >
+        Meu carrinho         <span class="cart-count" id="cart-count" aria-live="polite">0</span>
+      </button>
+      <button class="admin-toggle" id="admin-toggle" type="button">
+        Painel administrativo
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-content">
+          <p class="eyebrow">Café artesanal todos os dias</p>
+          <h1>O melhor café da cidade</h1>
+          <p>
+            Grãos selecionados, receitas especiais e um espaço acolhedor para
+            você aproveitar cada momento.
+          </p>
+          <a
+            class="button"
+            href="https://wa.me/5511000000000?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20uma%20reserva."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Faça sua reserva
+          </a>
+        </div>
+      </section>
+
+      <section class="section menu-section" id="cardapio">
+        <p class="eyebrow">Feito para saborear</p>
+        <h2>Nosso cardápio</h2>
+        <p class="menu-intro">
+          Do café da manhã ao lanche da tarde, temos opções para acompanhar seus
+          melhores momentos.
+        </p>
+        <div class="menu-grid">
+          <article class="menu-category">
+            <img
+              class="menu-image"
+              src="image/CAFE.jpg"
+              alt="Xícara de café preparada na hora"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>Cafés e bebidas</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/café-expresso.jpg"
+                  alt="Café espresso"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Espresso</h4>
+                  <span class="menu-price">R$ 7,00</span>
+                </div>
+                <p>Café intenso, encorpado e preparado na hora.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/café-expresso.jpg"
+                  alt="Café espresso duplo"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Espresso duplo</h4>
+                  <span class="menu-price">R$ 10,00</span>
+                </div>
+                <p>Uma dose dupla para quem gosta de sabor marcante.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/café-expresso.jpg"
+                  alt="Café coado"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Café coado</h4>
+                  <span class="menu-price">R$ 8,00</span>
+                </div>
+                <p>Clássico e aromático, servido fresquinho.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/CAFE.jpg"
+                  alt="Cappuccino"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Cappuccino</h4>
+                  <span class="menu-price">R$ 12,00</span>
+                </div>
+                <p>Espresso com leite vaporizado e espuma cremosa.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/CAFE.jpg"
+                  alt="Latte"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Latte</h4>
+                  <span class="menu-price">R$ 13,00</span>
+                </div>
+                <p>Espresso suave com bastante leite vaporizado.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/café-expresso.jpg"
+                  alt="Mocha"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Mocha</h4>
+                  <span class="menu-price">R$ 15,00</span>
+                </div>
+                <p>A combinação de café, leite e chocolate.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/CAFE.jpg"
+                  alt="Café gelado"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Café gelado</h4>
+                  <span class="menu-price">R$ 14,00</span>
+                </div>
+                <p>Café refrescante servido com gelo.</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="menu-category">
+            <img
+              class="menu-image"
+              src="image/Croissant.jpg"
+              alt="Pães e salgados fresquinhos"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>Salgados e refeições</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/pãodequejo.jpg"
+                  alt="Pão de queijo"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Pão de queijo</h4>
+                  <span class="menu-price">R$ 8,00</span>
+                </div>
+                <p>Quentinho por fora e macio por dentro.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/pãonachapa.jpg"
+                  alt="Pão na chapa"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Pão na chapa</h4>
+                  <span class="menu-price">R$ 9,00</span>
+                </div>
+                <p>Pão tostado na manteiga, simples e delicioso.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/mistoquente.jpg"
+                  alt="Misto quente"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Misto quente</h4>
+                  <span class="menu-price">R$ 16,00</span>
+                </div>
+                <p>Pão tostado com queijo derretido e presunto.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/Croissant.jpg"
+                  alt="Croissant"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Croissant</h4>
+                  <span class="menu-price">R$ 12,00</span>
+                </div>
+                <p>Massa folhada leve, perfeita para qualquer hora.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/Quiche.jpg"
+                  alt="Quiche"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Quiche do dia</h4>
+                  <span class="menu-price">R$ 16,00</span>
+                </div>
+                <p>Fatia de quiche com recheio preparado na casa.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/mistoquente.jpg"
+                  alt="Sanduíche natural"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Sanduíche natural</h4>
+                  <span class="menu-price">R$ 18,00</span>
+                </div>
+                <p>Uma opção leve com recheio fresco e pão macio.</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="menu-category">
+            <img
+              class="menu-image"
+              src="image/bolo-caseiro.jpg"
+              alt="Sobremesa doce servida em um prato"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>Sobremesas</h3>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/bolo-caseiro.jpg"
+                  alt="Bolo caseiro"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Bolo caseiro</h4>
+                  <span class="menu-price">R$ 12,00</span>
+                </div>
+                <p>Fatia macia para acompanhar seu café.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/brownier.jpg"
+                  alt="Brownie de chocolate"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Brownie de chocolate</h4>
+                  <span class="menu-price">R$ 14,00</span>
+                </div>
+                <p>Porção úmida e intensa para os apaixonados por chocolate.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/bolo-caseiro.jpg"
+                  alt="Cheesecake"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Cheesecake</h4>
+                  <span class="menu-price">R$ 16,00</span>
+                </div>
+                <p>Recheio cremoso sobre uma base crocante.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/bolo-caseiro.jpg"
+                  alt="Torta de limão"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Torta de limão</h4>
+                  <span class="menu-price">R$ 14,00</span>
+                </div>
+                <p>Recheio cítrico e suave com cobertura leve.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image"
+                  src="image/brownier.jpg"
+                  alt="Cookie"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Cookie da casa</h4>
+                  <span class="menu-price">R$ 8,00</span>
+                </div>
+                <p>Cookie dourado com gotas de chocolate.</p>
+              </li>
+              <li class="menu-item">
+                <img
+                  class="menu-item-image menu-item-image-pudim"
+                  src="image/pudim.jpg"
+                  alt="Pudim"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="menu-item-heading">
+                  <h4>Pudim</h4>
+                  <span class="menu-price">R$ 12,00</span>
+                </div>
+                <p>Uma sobremesa clássica com calda de caramelo.</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+        <p class="menu-note">
+          Preços sugeridos para demonstração; ajuste conforme seus valores
+          reais. Consulte a equipe sobre as opções do dia.
+        </p>
+      </section>
+
+      <section class="section space-section" id="sobre">
+        <img
+          class="space-image"
+          src="image/Quiche.jpg"
+          alt="Quiche preparada para acompanhar o café"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="space-content">
+          <p class="eyebrow">Sinta-se em casa</p>
+          <h2>Um cantinho para aproveitar</h2>
+          <p class="space-copy">
+            Mais do que tomar um café, queremos que você tenha tempo para
+            aproveitar. Nosso espaço é pensado para receber refeições, conversas
+            tranquilas e pausas gostosas no seu dia, com aconchego em cada
+            detalhe.
+          </p>
+          <a class="button" href="#contato">Venha nos visitar</a>
+        </div>
+      </section>
+    </main>
+
+    <aside
+      class="cart-panel"
+      id="cart-panel"
+      aria-labelledby="cart-title"
+      hidden
+    >
+      <div class="cart-header">
+        <div>
+          <p class="eyebrow">Seu pedido</p>
+          <h2 id="cart-title">Carrinho</h2>
+        </div>
+        <button
+          class="cart-close"
+          id="cart-close"
+          type="button"
+          aria-label="Fechar carrinho"
+        >
+          &times;
+        </button>
+      </div>
+      <p class="cart-empty" id="cart-empty">Seu carrinho está vazio.</p>
+      <ul class="cart-items" id="cart-items" aria-live="polite"></ul>
+      <div class="cart-summary">
+        <p>Total <strong id="cart-total">R$ 0,00</strong></p>
+        <a
+          class="checkout-button"
+          id="checkout-link"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-disabled="true"
+        >
+          Finalizar pedido pelo WhatsApp
+        </a>
+        <p class="cart-notice">
+          O pagamento será combinado com a equipe pelo WhatsApp.
+        </p>
+      </div>
+    </aside>
+
+    <aside
+      class="admin-panel"
+      id="admin-panel"
+      aria-labelledby="admin-title"
+      hidden
+    >
+      <div class="admin-header">
+        <div>
+          <p class="eyebrow">Configurações locais</p>
+          <h2 id="admin-title">Painel administrativo</h2>
+        </div>
+        <button
+          class="admin-close"
+          id="admin-close"
+          type="button"
+          aria-label="Fechar painel administrativo"
+        >
+          &times;
+        </button>
+      </div>
+      <form id="admin-form" class="admin-form">
+        <div class="admin-pix">
+          <label for="pix-key">Chave Pix</label>
+          <input
+            id="pix-key"
+            name="pix-key"
+            type="text"
+            value="gutolxs@outlook.com"
+            required
+          />
+          <label for="pix-merchant">Nome no comprovante</label>
+          <input
+            id="pix-merchant"
+            name="pix-merchant"
+            type="text"
+            value="CAFE BOM"
+            maxlength="25"
+            required
+          />
+          <label for="pix-city">Cidade</label>
+          <input
+            id="pix-city"
+            name="pix-city"
+            type="text"
+            value="SUA CIDADE"
+            maxlength="15"
+            required
+          />
+        </div>
+        <div class="admin-products" id="admin-products"></div>
+        <div class="admin-actions">
+          <button class="admin-save" type="submit">Salvar alterações</button>
+          <button class="admin-reset" id="admin-reset" type="button">
+            Restaurar valores padrão
+          </button>
+        </div>
+        <p class="admin-status" id="admin-status" role="status"></p>
+      </form>
+    </aside>
+
+    <div class="pix-modal" id="pix-modal" hidden>
+      <div
+        class="pix-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="pix-title"
+      >
+        <button
+          class="pix-close"
+          id="pix-close"
+          type="button"
+          aria-label="Fechar pagamento"
+        >
+          &times;
+        </button>
+        <p class="eyebrow">Pagamento por Pix</p>
+        <h2 id="pix-title">Escaneie ou copie o código</h2>
+        <p class="pix-total">Total: <strong id="pix-total">R$ 0,00</strong></p>
+        <div class="pix-info">
+          <span>Chave Pix</span>
+          <strong id="pix-key-display">gutolxs@outlook.com</strong>
+        </div>
+        <textarea
+          id="pix-copy"
+          class="pix-copy"
+          rows="4"
+          readonly
+          aria-label="Código Pix copia e cola"
+        ></textarea>
+        <button class="pix-copy-button" id="pix-copy-button" type="button">
+          Copiar código Pix
+        </button>
+        <a class="pix-confirm" id="pix-confirm" href="#" target="_blank" rel="noopener noreferrer">
+          Já paguei — confirmar pelo WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <footer id="contato">
+      <div>
+        <h2>Café Bom</h2>
+        <address class="business-info">
+          <p>
+            WhatsApp:
+            <a href="tel:+5511000000000">+55 (11) 00000-0000</a>
+          </p>
+          <p>
+            Email:
+            <a href="mailto:contato@exemplo.com">contato@exemplo.com</a>
+          </p>
+          <p>Endereço: Rua Exemplo, 123 - Centro, Sua Cidade - UF</p>
+          <p>Horário: segunda a sábado, das 8h às 18h; domingo, fechado.</p>
+        </address>
+      </div>
+      <div class="social">
+        <h3>Redes sociais</h3>
+        <p>Instagram: @seu_cafe</p>
+        <p>Facebook: /seu_cafe</p>
+      </div>
+      <div class="footer-notes">
+        <p>&copy; Café Bom. Todos os direitos reservados.</p>
+        <p class="template-note">
+          Modelo demonstrativo: atualize contatos, endereço, horário, redes,
+          fotos e preços antes de publicar.
+        </p>
+      </div>
+    </footer>
+    <a
+      class="whatsapp-button"
+      href="https://wa.me/5511000000000?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20Caf%C3%A9%20Bom."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Fale com o Café Bom pelo WhatsApp"
+    >
+      Chamar no WhatsApp
+    </a>
+  </body>
+</html>
